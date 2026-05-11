@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Trazabilidad MP</title>
+    <!-- Usar Inter para una fuente moderna y elegante -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js para los gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>Trazabilidad Materia Prima</h1>
+            <p>Monitoreo de ingresos - Actualizado en tiempo real</p>
+        </header>
+
+        <main>
+            <div class="glass-card kpi-card">
+                <h2>Ingreso de Hoy</h2>
+                <div class="kpi-value-container">
+                    <span class="kpi-value" id="today-kilos">--</span>
+                    <span class="kpi-unit">TN</span>
+                </div>
+                <div class="kpi-label" id="today-date-label">Cargando fecha...</div>
+            </div>
+
+            <div class="glass-card chart-card">
+                <div class="chart-header">
+                    <h2>Histórico de Ingresos (TN) por Fecha</h2>
+                    <div class="loader" id="chart-loader">Cargando datos...</div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="historyChart"></canvas>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            Camposol S.A. - Dashboard BI
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
